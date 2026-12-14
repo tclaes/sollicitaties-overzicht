@@ -6993,5 +6993,30 @@
       "score": "borderline",
       "toelichting": "Sterke React/TypeScript-frontend met design systems en visualisaties, hybride in Kruibeke (rand Antwerpen); contracttype niet vermeld en backend in Python/C++/Rust is vereist."
     }
+  },
+  {
+    "titel": "Full Stack JavaScript Developer",
+    "bedrijf": "Euricom",
+    "locatie": "Vlaanderen (standplaats niet vermeld, consultancy)",
+    "regio": "vlaanderen",
+    "url": "https://www.euri.com/en/jobs/javascript-developer",
+    "beschrijving": "Voltijdse consultancyrol bij Euricom, Anthropic Select Services Partner met AI-Empowered Development (tools zoals Claude). Vraagt React, Vue.js en/of Angular met TypeScript, SSR (Next.js, Nuxt, Remix) en Node.js-backends (ook Bun/Deno); minstens 5 jaar ervaring. Standplaats en contractvorm staan niet op de pagina.",
+    "bron": "andere",
+    "gecontroleerdOp": "2026-12-14",
+    "functie": "fullstack",
+    "tags": [
+      "Angular",
+      "React",
+      "Vue.js",
+      "TypeScript",
+      "Node.js",
+      "Next.js",
+      "Nuxt",
+      "AI-assisted"
+    ],
+    "match": {
+      "score": "goed",
+      "toelichting": "Frontend-framework (Angular/React/Vue) met TypeScript en Nuxt zijn je kern, Node.js als backend past bij je profiel en AI-gebruik is expliciet. Standplaats onbekend en consultancy, dus eerst checken of het Limburg/remote kan."
+    }
   }
 ]
