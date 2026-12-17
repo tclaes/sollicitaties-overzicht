@@ -232,6 +232,12 @@ describe("checkSyncInput: gecontroleerdOp", () => {
     expect(checkSyncInput([vacature({ gecontroleerdOp: "2026-11-03" })], opts).errors).toEqual([]);
   });
 
+  it("laat een verouderd item met paginaWeg door, enkel als waarschuwing", () => {
+    const r = checkSyncInput([vacature({ gecontroleerdOp: "2026-10-17", paginaWeg: true })], opts);
+    expect(r.errors).toEqual([]);
+    expect(r.warnings.map((w) => w.code)).toEqual(["pagina-weg"]);
+  });
+
   it("meldt een item dat 20 dagen niet is gecontroleerd, met het aantal dagen", () => {
     const r = checkSyncInput([vacature({ gecontroleerdOp: "2026-10-17" })], opts);
     expect(codes(r)).toEqual(["gecontroleerd-verouderd"]);
