@@ -182,6 +182,12 @@ export function checkSyncInput(
     } else if (todayDay !== null && day > todayDay) {
       fail("gecontroleerd-toekomst", `${label(e)}: gecontroleerdOp ${g} ligt in de toekomst.`);
     } else if (todayDay !== null && todayDay - day > maxAgeDays) {
+      if (e.v.paginaWeg === true) {
+        // Pagina is weg, maar het item blijft bewust staan (bv. gesolliciteerd): `verlopen: true`
+        // zou het Firestore-document en de sollicitatiestatus wissen. Geen blokkade, wel zichtbaar.
+        warn("pagina-weg", `${label(e)}: pagina niet meer live (paginaWeg), laatst gecontroleerd op ${g}, ${todayDay - day} dagen geleden.`);
+        continue;
+      }
       fail("gecontroleerd-verouderd", `${label(e)}: laatst gecontroleerd op ${g}, ${todayDay - day} dagen geleden (maximaal ${maxAgeDays}).`);
     }
   }

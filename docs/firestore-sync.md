@@ -30,7 +30,7 @@ The vacancy sync runs in GitHub Actions, no longer locally.
 - Merge gate: `scripts/check-sync-input.mjs` (`npm run check:sync-input`) runs in `auto-merge-vacature-sync.yml` and
   locally. It fails on duplicate vacancies (same normalized url / document id, or same title + company + location),
   on an active item that matches an archived (`nietInteressant`) one, and on active items whose `gecontroleerdOp` is
-  missing (from 2026-11-20) or older than 14 days. Same-company-and-title on another location is only a warning.
+  missing (from 2026-11-20) or older than 14 days (unless the item has `paginaWeg: true`: page gone but kept on purpose, e.g. applied/not-hired, because `verlopen` would delete the document; only warns, `pagina-weg`. The sync ignores this field). Same-company-and-title on another location is only a warning.
   Identity logic (`normalizeUrl`, `documentId`, `sameJobKey`) lives in `scripts/vacancy-keys.mjs`, shared with the
   sync and dedupe scripts.
 - After each sync the `Dedupe-check` step runs `dedupe:firestore -- --check` and fails the job if duplicates remain in
