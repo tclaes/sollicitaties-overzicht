@@ -694,7 +694,8 @@
       "score": "goed",
       "toelichting": "React/JavaScript-webapplicatie voor online solliciteren in regio Leuven, multidisciplinair team; je hebt hier al op gesolliciteerd."
     },
-    "gecontroleerdOp": "2026-12-02"
+    "gecontroleerdOp": "2026-12-02",
+    "paginaWeg": true
   },
   {
     "titel": "Senior Software Engineer",
@@ -1904,7 +1905,8 @@
       "score": "matig",
       "toelichting": "Vaste job, HTML/CSS/JavaScript-frontend van een e-recruitment webapp in Tervuren; eerder eenvoudig frontendwerk en de regio ligt ver weg. Je hebt hier al op gesolliciteerd."
     },
-    "gecontroleerdOp": "2026-12-02"
+    "gecontroleerdOp": "2026-12-02",
+    "paginaWeg": true
   },
   {
     "titel": "Full Stack developer",
@@ -1938,7 +1940,7 @@
       "TypeScript",
       "Java"
     ],
-    "gecontroleerdOp": "2026-12-04"
+    "gecontroleerdOp": "2026-12-17"
   },
   {
     "titel": "Senior Frontend Engineer (Benelux)",
@@ -2661,7 +2663,8 @@
       "Node.js",
       "Laravel"
     ],
-    "gecontroleerdOp": "2026-12-02"
+    "gecontroleerdOp": "2026-12-02",
+    "paginaWeg": true
   },
   {
     "titel": "Full stack developer",
@@ -3386,7 +3389,8 @@
       "score": "matig",
       "toelichting": "Full-stack JavaScript met frontend-accent (HTML/CSS/Sass) voor een e-recruitment webapp, vast contract, thuiswerk mogelijk; regio Tervuren ligt aan de rand."
     },
-    "gecontroleerdOp": "2026-12-02"
+    "gecontroleerdOp": "2026-12-02",
+    "paginaWeg": true
   },
   {
     "titel": "Full-Stack Developer",
@@ -4284,7 +4288,7 @@
       "score": "sterk",
       "toelichting": "Remote (EER) frontend met React, TypeScript en component-/designsystemen, accessibility en AI-assisted tooling; contracttype niet expliciet vermeld."
     },
-    "gecontroleerdOp": "2026-12-09"
+    "gecontroleerdOp": "2026-12-17"
   },
   {
     "titel": "Frontend Desktop Engineer (100% remote - Worldwide)",
@@ -4536,7 +4540,8 @@
       "Shopware",
       "E-commerce"
     ],
-    "gecontroleerdOp": "2026-12-07"
+    "gecontroleerdOp": "2026-12-07",
+    "paginaWeg": true
   },
   {
     "titel": "Full-Stack Developer",
@@ -4894,7 +4899,7 @@
       "score": "goed",
       "toelichting": "React + TypeScript frontend in Hasselt; Claude Code staat in de stack. Minpunt: bewezen React Native-ervaring gevraagd en contracttype niet vermeld."
     },
-    "gecontroleerdOp": "2026-12-09"
+    "gecontroleerdOp": "2026-12-17"
   },
   {
     "titel": "Frontend Developer (AI-inference product, consultancy-opdracht)",
@@ -4930,7 +4935,7 @@
     "url": "https://www.linkedin.com/jobs/view/4484381684/",
     "beschrijving": "Senior full-stack rol met front-end focus op zoe.com: acquisitie- en conversiejourneys (landingspagina's, checkout, sign-up). Frontend TypeScript/React/Next.js/GraphQL; backend Kotlin/Spring Boot en Python, waar je soms aanpassingen doet. Vast, voltijds contract (geen freelance), volledig remote voor kandidaten in VK/EU.",
     "bron": "linkedin",
-    "gecontroleerdOp": "2026-12-09",
+    "gecontroleerdOp": "2026-12-17",
     "functie": "fullstack",
     "tags": [
       "React",
@@ -5111,7 +5116,7 @@
       "score": "goed",
       "toelichting": "Angular + TypeScript over de hele stack, Antwerpen hybride. Minpunten: regio Antwerpen, en het profiel vraagt 1-3 jaar ervaring (mogelijk te junior)."
     },
-    "gecontroleerdOp": "2026-12-09"
+    "gecontroleerdOp": "2026-12-17"
   },
   {
     "titel": "Senior Software Engineer / Tech Lead",
@@ -5417,7 +5422,7 @@
     "url": "https://www.linkedin.com/jobs/view/4488832628/",
     "beschrijving": "Gefinancierde Belgische startup die een AI-native SaaS voor sportclubs bouwt (team van 7, waarvan 4 engineers). Full-stack op TypeScript, React.js, Next.js, Vercel, Supabase en Tailwind met AWS erachter; 3 dagen per week op kantoor in Mechelen, €65-72K + ESOP. Team werkt met Claude, Cursor en Gemini als vast onderdeel van de werkwijze. Borderline: frontend en backend even zwaar, bedrijfsnaam niet vermeld.",
     "bron": "linkedin",
-    "gecontroleerdOp": "2026-12-09",
+    "gecontroleerdOp": "2026-12-17",
     "functie": "fullstack",
     "tags": [
       "React",
@@ -5627,7 +5632,8 @@
     "match": {
       "score": "matig",
       "toelichting": "TypeScript full-stack met vast contract in Edegem, maar front-endframework niet vermeld en backend/database/integraties wegen zwaar; klein startup-team."
-    }
+    },
+    "paginaWeg": true
   },
   {
     "titel": "Software Developer (Full-stack, Node.js/TypeScript)",
@@ -5680,7 +5686,7 @@
     "url": "https://www.linkedin.com/jobs/view/4492804803/",
     "beschrijving": "Senior frontend (min. 8 jaar) met focus op TypeScript, Web Components, design systems, WCAG en UX engineering voor publieksgerichte webapplicaties van Europese instellingen. Architectuur, herbruikbare componenten via npm, Storybook. AI-assisted development tools zijn enkel een 'asset', geen kern. Contracttype niet vermeld op de pagina; op locatie, fulltime. Door Tom zelf gevonden.",
     "bron": "linkedin",
-    "gecontroleerdOp": "2026-12-09",
+    "gecontroleerdOp": "2026-12-17",
     "functie": "frontend",
     "tags": [
       "TypeScript",
@@ -7050,6 +7056,26 @@
     "match": {
       "score": "goed",
       "toelichting": "Sterke React/TypeScript-frontendrol, remote-first en full-time vanuit België; er komt Java/Spring-backendwerk bij en de eindklant is niet genoemd."
+    }
+  },
+  {
+    "titel": "Medior React Developer",
+    "bedrijf": "Mr. Watts (Cronos Groep)",
+    "locatie": "Hasselt (hybride)",
+    "regio": "limburg",
+    "url": "https://www.linkedin.com/jobs/view/4502130713/",
+    "beschrijving": "Software production house (Digital Twins voor o.a. EUROCONTROL, DEME). Complexe, data-intensieve webapps in React + TypeScript (Redux/Zustand, WebSockets/SSE), 4+ jaar ervaring. Verkend AI-assisted development en agentic AI als productiviteitsboost (zwak signaal, geen kern van de rol). Contracttype niet vermeld op LinkedIn.",
+    "bron": "linkedin",
+    "gecontroleerdOp": "2026-12-17",
+    "functie": "frontend",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Hasselt"
+    ],
+    "match": {
+      "score": "goed",
+      "toelichting": "React + TypeScript is de kern, Hasselt (hybride); stack past bij zijn sterke React-kant. Contracttype staat niet in de vacature; AI-vermelding is enkel 'explore', dus niet als AI-assisted gemarkeerd."
     }
   }
 ]
