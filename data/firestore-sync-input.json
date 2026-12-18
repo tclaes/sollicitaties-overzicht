@@ -154,7 +154,8 @@
         "url": "https://be.indeed.com/viewjob?jk=0acb267605dffaeb"
       }
     ],
-    "gecontroleerdOp": "2026-12-07"
+    "gecontroleerdOp": "2026-12-07",
+    "verlopen": true
   },
   {
     "titel": "Fullstack PHP developer met AI ambitie",
