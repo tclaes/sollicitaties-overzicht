@@ -281,7 +281,7 @@
       "score": "laag",
       "toelichting": "Summiere beschrijving: enkel een Node.js-developerrol via Kingfisher, geen frontend-aandeel vermeld; Node.js is bij jou slechts basis."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "React Developer | 3 dagen thuiswerk",
@@ -299,7 +299,7 @@
       "score": "goed",
       "toelichting": "React-developer in Lummen (Limburg) met 3 dagen thuiswerk; beschrijving is summier, contract en frontend-aandeel niet vermeld."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Full-Stack Developer | React/Node.js",
@@ -318,7 +318,7 @@
       "score": "goed",
       "toelichting": "Full-stack React/Node.js via Kingfisher, regio Antwerpen/Limburg; stack past, maar de beschrijving zegt niets over het frontend-aandeel."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "React developer (Tesla bedrijfswagen)",
@@ -785,7 +785,7 @@
       "score": "laag",
       "toelichting": "Full-stack met .NET-zwaartepunt: minimaal 5 jaar ervaring als Full-Stack .NET Developer gevraagd, Angular 'goede ervaring'; contracttype staat niet op de pagina."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Software Engineer",
@@ -943,7 +943,7 @@
       "score": "goed",
       "toelichting": "Full-stack React + Node.js (NestJS, GraphQL), volledig remote, 4+ jaar ervaring; backend weegt mee, maar de stack ligt dicht bij jouw profiel."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Software Developer .NET & React",
@@ -998,7 +998,7 @@
       "score": "goed",
       "toelichting": "React op de front-end met focus op componenten, UX, state management en technische richting van de frontend; .NET in de backend, regio Mechelen."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": ".NET/React AI Software Engineer",
@@ -1473,7 +1473,7 @@
       "score": "goed",
       "toelichting": "Front-end bij digital agency Engaged.be (Vue, WebGL als plus), hybride in Antwerpen; agencywerk met immersieve webervaringen."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Front-end Developer",
@@ -1746,7 +1746,7 @@
         "url": "https://www.vdab.be/vindeenjob/vacatures/74362768/net-developer"
       }
     ],
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Full Stack Developer (.NET / Angular)",
@@ -2596,7 +2596,7 @@
       "score": "goed",
       "toelichting": "React/Next.js + TypeScript voor een AI-portaal (MySQL via Prisma, Jest/Cypress, Scrum) in Turnhout; 2-3 jaar ervaring gevraagd. De titel zegt AI, maar het werk is portaalontwikkeling."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Full Stack Engineer",
@@ -3266,7 +3266,7 @@
       "score": "matig",
       "toelichting": "React-frontend naast Java/Spring Boot-backend bij een SaaS-bedrijf in Mechelen; frontend-aandeel niet gekwantificeerd. AI-assisted development (Codex, Claude) is een plus."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Angular Developer",
@@ -3467,7 +3467,7 @@
       "score": "goed",
       "toelichting": "Full-stack bij digital product studio Hatch met Vue/React/Angular + Node/NestJS en AWS, 3+ jaar JS/TS; kantoor in Leuven, niet volledig remote."
     },
-    "gecontroleerdOp": "2026-12-24"
+    "gecontroleerdOp": "2026-12-25"
   },
   {
     "titel": "Senior Full Stack .NET/Angular Developer",
@@ -4721,7 +4721,7 @@
       "score": "goed",
       "toelichting": "Full-stack TypeScript/Next.js (React) voor een ESG-/klimaatplatform, voltijds in-house, flexibel remote binnen Vlaanderen; ook een deel backend/data."
     },
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "extraBronnen": [
       {
         "bron": "linkedin",
@@ -6145,7 +6145,7 @@
     "url": "https://careers.twipemobile.com/o/full-stack-engineer",
     "beschrijving": "Full-stack bij mediatech-scale-up Twipe: schaalbare applicaties in C#/.NET en React, API's en modernisering van de cloudinfrastructuur. Min. 3 jaar ervaring, React en JavaScript/TypeScript.",
     "bron": "andere",
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "functie": "fullstack",
     "tags": [
       "C#",
@@ -6553,7 +6553,7 @@
     "url": "https://applisquare.be/jobs/react-software-engineer",
     "beschrijving": "React-ontwikkelaar (5+ jaar ervaring) voor geavanceerde webapplicaties bij een internationale softwareorganisatie in Mechelen; code reviews, testing, CI/CD, architectuur; C#/.NET een plus; flexibele werkmogelijkheden. Borderline: contracttype niet vermeld op de pagina (recruiter Applisquare), bedrijf anoniem.",
     "bron": "andere",
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "functie": "frontend",
     "tags": [
       "React"
@@ -6577,7 +6577,7 @@
     "url": "https://relu.jobs.personio.com/job/2840807",
     "beschrijving": "Vast contract (permanent employee), voltijds bij Leuvense AI-start-up voor tandtechnische 3D-ontwerpen. Je bent eigenaar van de UX van het Automate-platform: design system (tokens, dialogs, buttons) uitbouwen, een tabelcomponent à la Linear/Notion, eenvoudigere orderflows, inbox-UX en onboarding. Stack: Vue 3, TypeScript, Vuetify, Pinia, vue-query, Nx-monorepo; af en toe three.js en FastAPI-endpoints. Vraagt 3+ jaar web-product-UI's, ervaring met een component library/design system; React mag als je wil overschakelen naar Vue. Bedrijf noemt zich AI-native, maar er staat geen concrete AI-codingtool in de vacature.",
     "bron": "andere",
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "functie": "frontend",
     "tags": [
       "Vue",
@@ -6599,7 +6599,7 @@
     "url": "https://relu.jobs.personio.com/job/2732562",
     "beschrijving": "Vast contract (permanent employee), voltijds in het Platform-team van Relu (AI-start-up, Leuven): web-app, 3D-viewer, integraties met scanners/printers en infrastructuur. Frontend Vue.js + TypeScript + Three.js, backend Python/FastAPI met PostgreSQL. Borderline: één taak is 'agents bouwen' die lab-processen automatiseren; de kern is wel de webplatform-/UI-ontwikkeling.",
     "bron": "andere",
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "functie": "fullstack",
     "tags": [
       "Vue",
@@ -6621,7 +6621,7 @@
     "url": "https://faktionbv1.recruitee.com/o/full-stack-engineer-typescript",
     "beschrijving": "Full-stack applicaties bouwen met TypeScript, React en Node.js (NestJS), PostgreSQL en cloud/CI-CD voor klanten en eigen producten van AI-bedrijf Faktion. AI-signaal: 'AI coding agents are part of our everyday workflow' en praktijkervaring met AI coding agents is een vereiste. 5+ jaar full-stack, native Nederlands. Pakket met bedrijfswagen (vast dienstverband, contracttype niet letterlijk vermeld). Agents/AI-apps bouwen is enkel een nice-to-have.",
     "bron": "andere",
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "functie": "fullstack",
     "tags": [
       "TypeScript",
@@ -6633,7 +6633,13 @@
     "match": {
       "score": "goed",
       "toelichting": "TypeScript + React full-stack in Antwerpen, team werkt dagelijks met AI coding agents; Node/NestJS-backend en regio Antwerpen drukken de score licht."
-    }
+    },
+    "extraBronnen": [
+      {
+        "bron": "linkedin",
+        "url": "https://www.linkedin.com/jobs/view/4506154642/"
+      }
+    ]
   },
   {
     "titel": "Full Stack Developer",
@@ -6700,7 +6706,7 @@
     "url": "https://kingfisher-recruitment.be/vacatures/it/development/back-end/full-stack-software-engineer",
     "beschrijving": "Vaste job bij een softwareproductbedrijf met een geïntegreerd platform voor een nichesector. Je vertaalt businessvereisten naar technische oplossingen over de volledige ontwikkelcyclus en denkt mee hoe AI processen en producten kan versnellen. Eerste werkervaring als developer volstaat; cloudkennis is een plus. Bedrijfswagen, veel thuiswerk. Borderline: de vacature noemt geen stack of frontend-framework en staat bij Kingfisher onder 'back-end'. Dezelfde klant zoekt ook een 'Software Developer (AI)' in Halen en een 'Agentic Software Engineer' in Diest (niet opgenomen).",
     "bron": "andere",
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "functie": "fullstack",
     "tags": [
       "Limburg",
@@ -7114,7 +7120,7 @@
     "url": "https://www.euri.com/en/jobs/javascript-developer",
     "beschrijving": "Voltijdse consultancyrol bij Euricom, Anthropic Select Services Partner met AI-Empowered Development (tools zoals Claude). Vraagt React, Vue.js en/of Angular met TypeScript, SSR (Next.js, Nuxt, Remix) en Node.js-backends (ook Bun/Deno); minstens 5 jaar ervaring. Standplaats en contractvorm staan niet op de pagina.",
     "bron": "andere",
-    "gecontroleerdOp": "2026-12-24",
+    "gecontroleerdOp": "2026-12-25",
     "functie": "fullstack",
     "tags": [
       "Angular",
@@ -7237,7 +7243,9 @@
         "bron": "vdab",
         "url": "https://www.vdab.be/vindeenjob/vacatures/75290582"
       }
-    ]
+    ],
+    "nietInteressant": true,
+    "archiefReden": "Niet interessant voor mij"
   },
   {
     "titel": "Full Stack .NET Developer (Angular of Blazor)",
@@ -7284,7 +7292,9 @@
         "bron": "andere",
         "url": "https://make-it-fit.odoo.com/jobs/lead-developer-ai-first-lexigogo-55"
       }
-    ]
+    ],
+    "nietInteressant": true,
+    "archiefReden": "Niet interessant voor mij"
   },
   {
     "titel": "Full-stack Developer (.NET / Angular)",
@@ -7384,7 +7394,9 @@
     "match": {
       "score": "goed",
       "toelichting": "React-frontendrol, full-time en remote, met 4+ jaar frontend gevraagd. Het contracttype (vast of niet) staat niet vermeld."
-    }
+    },
+    "nietInteressant": true,
+    "archiefReden": "Niet interessant voor mij"
   },
   {
     "titel": "Full Stack Consultant",
@@ -7406,6 +7418,68 @@
     "match": {
       "score": "laag",
       "toelichting": "Sterke Angular-kennis is gevraagd, maar de rol vraagt 4-5 jaar in de Microsoft-stack (C#/.NET). Standplaats is enkel als 'Vlaanderen' vermeld."
+    }
+  },
+  {
+    "titel": "Frontend Developer",
+    "bedrijf": "Almaviva Group",
+    "locatie": "Brussel (op afstand volgens LinkedIn)",
+    "regio": "remote",
+    "url": "https://www.linkedin.com/jobs/view/4504263356/",
+    "beschrijving": "Webapplicaties en hybride mobiele apps met Angular 14+, TypeScript, Web Components en herbruikbare UI-componenten. Professioneel gebruik van AI-assisted codingtools staat bij de gevraagde expertise. Borderline: contracttype niet gezien en remote komt enkel uit het LinkedIn-label.",
+    "bron": "linkedin",
+    "gecontroleerdOp": "2026-12-25",
+    "functie": "frontend",
+    "tags": [
+      "AI-assisted",
+      "Angular",
+      "TypeScript",
+      "Web Components"
+    ],
+    "match": {
+      "score": "borderline",
+      "toelichting": "Angular, TypeScript en Web Components zijn de kern, met AI-codingtools als vereiste. Contracttype is niet vermeld in wat gelezen is; remote enkel volgens het LinkedIn-label."
+    }
+  },
+  {
+    "titel": "Experienced Product Engineer",
+    "bedrijf": "Phished",
+    "locatie": "Leuven (hybride)",
+    "regio": "vlaanderen",
+    "url": "https://www.linkedin.com/jobs/view/4437764029/",
+    "beschrijving": "Full-stack productwerk aan een cybersecurity-awarenessplatform met PHP/Laravel en de TALL-stack (Tailwind, Alpine, Laravel, Livewire), op Google Cloud. Je stuurt agentic tools aan en werkt parallel met agents. Borderline voor de frontend-eis: geen React, Angular of Vue.",
+    "bron": "linkedin",
+    "gecontroleerdOp": "2026-12-25",
+    "functie": "fullstack",
+    "tags": [
+      "AI-assisted",
+      "PHP",
+      "Laravel",
+      "Alpine.js"
+    ],
+    "match": {
+      "score": "laag",
+      "toelichting": "Leuven en een uitgesproken agentic werkwijze, maar diepgaande PHP/Laravel-expertise is vereist en er is geen React, Angular of Vue."
+    }
+  },
+  {
+    "titel": "Software Engineer - Analyst Developer",
+    "bedrijf": "Bank Van Breda",
+    "locatie": "Antwerpen (hybride, max. 50% thuiswerk)",
+    "regio": "antwerpen",
+    "url": "https://www.linkedin.com/jobs/view/4203345666/",
+    "beschrijving": "Eigen core-bankingsysteem plus web- en mobiele applicaties met .NET, C#, Blazor, MAUI en React. Vast salaris.",
+    "bron": "linkedin",
+    "gecontroleerdOp": "2026-12-25",
+    "functie": "fullstack",
+    "tags": [
+      "React",
+      ".NET",
+      "Blazor"
+    ],
+    "match": {
+      "score": "laag",
+      "toelichting": "React zit in de stack, maar het zwaartepunt is Microsoft/.NET. Antwerpen, maximaal 50% thuiswerk."
     }
   }
 ]
