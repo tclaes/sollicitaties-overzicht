@@ -36,8 +36,9 @@ flowchart LR
    browser. It filters on my profile (frontend/full-stack, region, permanent contract,
    AI-assisted development) and skips anything I previously marked as "not
    interesting", which it reads straight from Firestore.
-2. **Data as code.** The result is a single versioned JSON file, the one source of
-   truth for vacancies. The agent never pushes to `main`; it opens a pull request.
+2. **Data as code.** The result is a single versioned JSON file, the source of truth
+   for scanned vacancy content. Review state (status, favorites, archiving) lives in
+   Firestore. The agent never pushes to `main`; it opens a pull request.
 3. **Gated auto-merge.** A PR that changes *only* that file and passes schema
    validation is merged automatically. If a PR touches any other file, it waits for
    human review.
@@ -73,8 +74,9 @@ There is no custom server. Four workflows together act as the backend:
   squash-merges, then explicitly triggers the sync. That explicit trigger is needed
   because a merge made with `GITHUB_TOKEN` doesn't start new workflows.
 - **`sync-firestore.yml`**: `concurrency` guarantees two syncs never run at once. The
-  service account only exists for the duration of the run (`umask 077`, removed in an
-  `always()` step). The dedupe check runs as a dry run by default.
+  service-account key is stored as a repository secret and only written to a
+  temporary file for the run (`umask 077`), which an `always()` step removes. The
+  dedupe check runs as a dry run by default.
 - **`deploy.yml`**: builds and deploys to Firebase Hosting on every push to `main`.
 
 ### Firebase integration
